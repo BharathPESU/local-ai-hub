@@ -1,0 +1,6 @@
+{
+  "name": "Local AI Hub",
+  "description": "Run open-source AI models including text, vision, and speech categories entirely offline on an Android device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
